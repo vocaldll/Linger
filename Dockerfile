@@ -1,8 +1,8 @@
-FROM node:24-trixie-slim AS build
+FROM node:26-trixie-slim AS build
 
 WORKDIR /app
 
-RUN corepack enable
+RUN npm install --global corepack && corepack enable
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
@@ -12,7 +12,7 @@ COPY src ./src
 RUN pnpm run build \
     && pnpm prune --prod
 
-FROM node:24-trixie-slim AS runtime
+FROM node:26-trixie-slim AS runtime
 
 WORKDIR /app
 
