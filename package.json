@@ -38,7 +38,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
-		"@inquirer/testing": "^3.4.1",
+		"@inquirer/testing": "^4.0.0",
 		"@types/node": "^26.6.11",
 		"@types/qrcode-terminal": "^0.12.2",
 		"@types/steam-user": "^5.1.1",
