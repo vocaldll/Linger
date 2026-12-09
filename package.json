@@ -29,7 +29,7 @@
 		"node": ">=24.0.0"
 	},
 	"dependencies": {
-		"@inquirer/core": "^12.1.1",
+		"@inquirer/core": "^13.0.0",
 		"@inquirer/prompts": "^8.8.1",
 		"cheerio": "^1.2.0",
 		"qrcode-terminal": "^0.12.0",
